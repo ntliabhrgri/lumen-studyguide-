@@ -1,0 +1,10 @@
+{
+  "name": "Lumen Study Workspace",
+  "description": "Casual, intuitive AI study buddy with a handwritten whiteboard, voice conversation, and multi-source knowledge base for notes, videos, YouTube playlists, and websites.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
